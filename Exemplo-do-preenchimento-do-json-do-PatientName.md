@@ -1,4 +1,4 @@
-Neste repositório o envio do PatientName, pode ser feito de duas formas:
+Neste repositório, o envio do PatientName pode ser feito de duas formas:
 
  - Via string (não oficial)
 
